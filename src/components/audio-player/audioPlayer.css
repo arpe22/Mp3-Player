@@ -1,0 +1,72 @@
+.player-container {
+  background: #111;
+  padding: 16px;
+  border-radius: 10px;
+  color: white;
+  width: 100%;
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 500px;
+}
+
+.title {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.btn {
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.btn.small {
+  font-size: 22px;
+}
+
+.progress-bar {
+  width: 100%;
+  appearance: none;
+  height: 4px;
+  background: #333;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.progress-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  background: #ff8a36;
+  border-radius: 50%;
+}
+
+.time-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.volume-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.volume-slider {
+  width: 100px;
+}
